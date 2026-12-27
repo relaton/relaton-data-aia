@@ -1,0 +1,51 @@
+---
+id: NAS1776Rev4
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 450 °F, 800 °F NUT, SELF-LOCKING, PLATE, ONE LUG, LOW HEIGHT, CBORED, REDUCED
+    RIVET SPACING, 160 KSI, 450 °F, 800 °F NUT, SELF-LOCKING, PLATE,
+  type: title-main
+- language: en
+  script: Latn
+  content: 450 °F, 800 °F NUT, SELF-LOCKING, PLATE, ONE LUG, LOW HEIGHT, CBORED, REDUCED
+    RIVET SPACING, 160 KSI, 450 °F, 800 °F NUT, SELF-LOCKING, PLATE,
+  type: main
+source:
+- type: src
+  content: https://www.aia-aerospace.org/wp-content/uploads/26-02-NAS-Mailing-28-February-202690.pdf
+docidentifier:
+- content: NAS1776 Rev 4
+  type: AIA
+  primary: true
+- content: P2545AIA
+  type: AIA-PROJECT
+date:
+- type: circulated
+  at: '2026-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Aerospace Industries Association of America, Inc.
+    abbreviation:
+      content: AIA
+    identifier:
+    - type: uri
+      content: https://www.aia-aerospace.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: aia

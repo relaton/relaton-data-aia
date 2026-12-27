@@ -1,0 +1,51 @@
+---
+id: NA0070Rev3
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: SCREW, MACHINE, 100° FLUSH HEAD, OFFSET CRUCIFORM AND RIBBED OFFSET CRUCIFORM
+    RECESS, FULL THREAD, A286 CRES, 1100 MPa, METRIC
+  type: title-main
+- language: en
+  script: Latn
+  content: SCREW, MACHINE, 100° FLUSH HEAD, OFFSET CRUCIFORM AND RIBBED OFFSET CRUCIFORM
+    RECESS, FULL THREAD, A286 CRES, 1100 MPa, METRIC
+  type: main
+source:
+- type: src
+  content: https://www.aia-aerospace.org/wp-content/uploads/26-08-NAS-Mailing-31-August-2026.pdf
+docidentifier:
+- content: NA0070 Rev 3
+  type: AIA
+  primary: true
+- content: P755AIA-26304
+  type: AIA-PROJECT
+date:
+- type: circulated
+  at: '2026-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Aerospace Industries Association of America, Inc.
+    abbreviation:
+      content: AIA
+    identifier:
+    - type: uri
+      content: https://www.aia-aerospace.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: aia

@@ -1,0 +1,51 @@
+---
+id: NAS9300110Rev2
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'LONG TERM ARCHIVING AND RETRIEVAL OF DIGITAL TECHNICAL PRODUCT DOCUMENTATION
+    SUCH AS 3D, CAD AND PDM DATA — PART 110: CAD MECHANICAL 3D EXPLICIT'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'LONG TERM ARCHIVING AND RETRIEVAL OF DIGITAL TECHNICAL PRODUCT DOCUMENTATION
+    SUCH AS 3D, CAD AND PDM DATA — PART 110: CAD MECHANICAL 3D EXPLICIT'
+  type: main
+source:
+- type: src
+  content: https://www.aia-aerospace.org/wp-content/uploads/26-07-NAS-Mailing-31-July-2026.pdf
+docidentifier:
+- content: NAS9300-110 Rev 2
+  type: AIA
+  primary: true
+- content: E231
+  type: AIA-PROJECT
+date:
+- type: circulated
+  at: '2026-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Aerospace Industries Association of America, Inc.
+    abbreviation:
+      content: AIA
+    identifier:
+    - type: uri
+      content: https://www.aia-aerospace.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: aia

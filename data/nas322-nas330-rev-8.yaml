@@ -1,0 +1,49 @@
+---
+id: NAS322NAS330Rev8
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: CABLE ASSEMBLY, SWAGED TYPE, TYPE II TERMINALS
+  type: title-main
+- language: en
+  script: Latn
+  content: CABLE ASSEMBLY, SWAGED TYPE, TYPE II TERMINALS
+  type: main
+source:
+- type: src
+  content: https://www.aia-aerospace.org/wp-content/uploads/26-06-NAS-Mailing-30-June-2026.pdf
+docidentifier:
+- content: NAS322-NAS330 Rev 8
+  type: AIA
+  primary: true
+- content: P755AIA-20215
+  type: AIA-PROJECT
+date:
+- type: circulated
+  at: '2026-06-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Aerospace Industries Association of America, Inc.
+    abbreviation:
+      content: AIA
+    identifier:
+    - type: uri
+      content: https://www.aia-aerospace.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: aia

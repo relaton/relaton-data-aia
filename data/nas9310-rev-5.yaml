@@ -1,0 +1,51 @@
+---
+id: NAS9310Rev5
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: RIVET, BLIND, PROTRUDING HEAD, MECHANICALLY LOCKED SPINDLE, BULBED, NICKEL-COPPER
+    AND NICKEL ALLOY SLEEVE, OVERSIZE DIAMETER
+  type: title-main
+- language: en
+  script: Latn
+  content: RIVET, BLIND, PROTRUDING HEAD, MECHANICALLY LOCKED SPINDLE, BULBED, NICKEL-COPPER
+    AND NICKEL ALLOY SLEEVE, OVERSIZE DIAMETER
+  type: main
+source:
+- type: src
+  content: https://www.aia-aerospace.org/wp-content/uploads/26-04-NAS-Mailing-30-April-2026.pdf
+docidentifier:
+- content: NAS9310 Rev 5
+  type: AIA
+  primary: true
+- content: P2606AIA
+  type: AIA-PROJECT
+date:
+- type: circulated
+  at: '2026-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Aerospace Industries Association of America, Inc.
+    abbreviation:
+      content: AIA
+    identifier:
+    - type: uri
+      content: https://www.aia-aerospace.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: aia

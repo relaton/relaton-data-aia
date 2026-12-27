@@ -1,0 +1,51 @@
+---
+id: NAS1724Rev5
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: FASTENER, SHEAR, 100° STANDARD FLUSH HEAD, TAPERED SHANK (TS), 95 KSI Fsu,
+    108 KSI Fsu, 110 KSI Fsu, 125 KSI Fsu, 132 KSI Fsu, 156 KSI Fsu
+  type: title-main
+- language: en
+  script: Latn
+  content: FASTENER, SHEAR, 100° STANDARD FLUSH HEAD, TAPERED SHANK (TS), 95 KSI Fsu,
+    108 KSI Fsu, 110 KSI Fsu, 125 KSI Fsu, 132 KSI Fsu, 156 KSI Fsu
+  type: main
+source:
+- type: src
+  content: https://www.aia-aerospace.org/wp-content/uploads/26-03-NAS-Mailing-31-March-2026.pdf
+docidentifier:
+- content: NAS1724 Rev 5
+  type: AIA
+  primary: true
+- content: P755AIA-23433
+  type: AIA-PROJECT
+date:
+- type: circulated
+  at: '2026-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Aerospace Industries Association of America, Inc.
+    abbreviation:
+      content: AIA
+    identifier:
+    - type: uri
+      content: https://www.aia-aerospace.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: aia

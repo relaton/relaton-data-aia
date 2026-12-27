@@ -1,0 +1,49 @@
+---
+id: NAS410Rev6
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: NAS CERTIFICATION & QUALIFICATION OF NONDESTRUCTIVE TEST PERSONNEL
+  type: title-main
+- language: en
+  script: Latn
+  content: NAS CERTIFICATION & QUALIFICATION OF NONDESTRUCTIVE TEST PERSONNEL
+  type: main
+source:
+- type: src
+  content: https://www.aia-aerospace.org/wp-content/uploads/25-12-NAS-Mailing-01-December-2025.pdf
+docidentifier:
+- content: NAS410 Rev 6
+  type: AIA
+  primary: true
+- content: Q009
+  type: AIA-PROJECT
+date:
+- type: circulated
+  at: '2025-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Aerospace Industries Association of America, Inc.
+    abbreviation:
+      content: AIA
+    identifier:
+    - type: uri
+      content: https://www.aia-aerospace.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: aia

@@ -1,0 +1,49 @@
+---
+id: NAS1687Rev5
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: NICKEL ALLOY, MECHANICALLY
+  type: title-main
+- language: en
+  script: Latn
+  content: NICKEL ALLOY, MECHANICALLY
+  type: main
+source:
+- type: src
+  content: https://www.aia-aerospace.org/wp-content/uploads/26-05-NAS-Mailing-31-May-2026.pdf
+docidentifier:
+- content: NAS1687 Rev 5
+  type: AIA
+  primary: true
+- content: P2400HFS
+  type: AIA-PROJECT
+date:
+- type: circulated
+  at: '2026-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Aerospace Industries Association of America, Inc.
+    abbreviation:
+      content: AIA
+    identifier:
+    - type: uri
+      content: https://www.aia-aerospace.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: aia

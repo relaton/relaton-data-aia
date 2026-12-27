@@ -1,0 +1,51 @@
+---
+id: NAS1200Rev13
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: RIVET, SOLID, 100° FLUSH SHEAR HEAD, A286 CORROSION RESISTANT STEEL AND
+    NICKEL-COPPER
+  type: title-main
+- language: en
+  script: Latn
+  content: RIVET, SOLID, 100° FLUSH SHEAR HEAD, A286 CORROSION RESISTANT STEEL AND
+    NICKEL-COPPER
+  type: main
+source:
+- type: src
+  content: https://www.aia-aerospace.org/wp-content/uploads/26-10-NAS-Mailing-31-October-2026.pdf
+docidentifier:
+- content: NAS1200 Rev 13
+  type: AIA
+  primary: true
+- content: P755AIA-26308
+  type: AIA-PROJECT
+date:
+- type: circulated
+  at: '2026-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Aerospace Industries Association of America, Inc.
+    abbreviation:
+      content: AIA
+    identifier:
+    - type: uri
+      content: https://www.aia-aerospace.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: aia

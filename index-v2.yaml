@@ -1,0 +1,1490 @@
+---
+- :id:
+    _type: pubid:aia:part-standard
+    number: '0001'
+    series: NA
+    range_end: NA0006
+    revision: '2'
+  :file: data/na0001-na0006-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '0008'
+    series: NA
+    revision: '4'
+  :file: data/na0008-rev-4.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '0033'
+    series: NA
+    range_end: NA0034
+    revision: '5'
+  :file: data/na0033-na0034-rev-5.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '0051'
+    series: NA
+    revision: '2'
+  :file: data/na0051-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '0068'
+    series: NA
+    revision: '9'
+  :file: data/na0068-rev-9.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '0070'
+    series: NA
+    revision: '3'
+  :file: data/na0070-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '0075'
+    series: NA
+    range_end: NA0076
+    revision: '4'
+  :file: data/na0075-na0076-rev-4.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '0080'
+    series: NA
+    revision: '5'
+  :file: data/na0080-rev-5.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '0084'
+    series: NA
+    revision: '5'
+  :file: data/na0084-rev-5.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '0132'
+    series: NA
+    revision: '3'
+  :file: data/na0132-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '0140'
+    series: NA
+    range_end: NA0144
+    revision: '2'
+  :file: data/na0140-na0144-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '0146'
+    series: NA
+    revision: '3'
+  :file: data/na0146-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '0153'
+    series: NA
+    revision: '3'
+  :file: data/na0153-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '0184'
+    series: NA
+    revision: '3'
+  :file: data/na0184-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '0242'
+    series: NA
+    revision: '2'
+  :file: data/na0242-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '0252'
+    series: NA
+    revision: '2'
+  :file: data/na0252-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '0274'
+    series: NA
+    revision: '2'
+  :file: data/na0274-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1003'
+    series: NAS
+    range_end: NAS1020
+    revision: '10'
+  :file: data/nas1003-nas1020-rev-10.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1027'
+    series: NAS
+    revision: '7'
+  :file: data/nas1027-rev-7.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1030'
+    series: NAS
+    revision: '6'
+  :file: data/nas1030-rev-6.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1031'
+    series: NAS
+    revision: '8'
+  :file: data/nas1031-rev-8.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1032'
+    series: NAS
+    revision: '8'
+  :file: data/nas1032-rev-8.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1033'
+    series: NAS
+    revision: '8'
+  :file: data/nas1033-rev-8.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1042'
+    series: NAS
+    revision: '5'
+  :file: data/nas1042-rev-5.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1044'
+    series: NAS
+    revision: '5'
+  :file: data/nas1044-rev-5.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1054'
+    series: NAS
+    revision: '6'
+  :file: data/nas1054-rev-6.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1056'
+    series: NAS
+    revision: '10'
+  :file: data/nas1056-rev-10.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1057'
+    series: NAS
+    revision: '11'
+  :file: data/nas1057-rev-11.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1081'
+    series: NAS
+    revision: '18'
+  :file: data/nas1081-rev-18.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1081'
+    series: NAS
+    revision: '19'
+  :file: data/nas1081-rev-19.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '10971'
+    series: NASM
+    revision: '2'
+  :file: data/nasm10971-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1121'
+    series: NAS
+    range_end: NAS1128
+    revision: '15'
+  :file: data/nas1121-nas1128-rev-15.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1160'
+    series: NAS
+    revision: '7'
+  :file: data/nas1160-rev-7.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1189'
+    series: NAS
+    revision: '15'
+  :file: data/nas1189-rev-15.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1189'
+    series: NAS
+    revision: '16'
+  :file: data/nas1189-rev-16.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1190'
+    series: NAS
+    revision: '19'
+  :file: data/nas1190-rev-19.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1195'
+    series: NAS
+    revision: '6'
+  :file: data/nas1195-rev-6.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1198'
+    series: NAS
+    revision: '8'
+  :file: data/nas1198-rev-8.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1199'
+    series: NAS
+    revision: '8'
+  :file: data/nas1199-rev-8.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1200'
+    series: NAS
+    revision: '13'
+  :file: data/nas1200-rev-13.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1216'
+    series: NAS
+    revision: '12'
+  :file: data/nas1216-rev-12.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1271'
+    series: NAS
+    range_end: NAS1280
+    revision: '10'
+  :file: data/nas1271-nas1280-rev-10.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1292'
+    series: NAS
+    range_end: NAS1296
+    revision: '5'
+  :file: data/nas1292-nas1296-rev-5.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1297'
+    series: NAS
+    revision: '7'
+  :file: data/nas1297-rev-7.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1298'
+    series: NAS
+    revision: '4'
+  :file: data/nas1298-rev-4.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1301'
+    series: NAS
+    revision: '6'
+  :file: data/nas1301-rev-6.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1312'
+    series: NASM
+    dash_number: '1'
+    revision: '1'
+  :file: data/nasm1312-1-rev-1.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1312'
+    series: NASM
+    dash_number: '17'
+    revision: '2'
+  :file: data/nasm1312-17-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1322'
+    series: NAS
+    range_end: NAS1326
+    revision: '5'
+  :file: data/nas1322-nas1326-rev-5.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1329'
+    series: NAS
+    revision: '13'
+  :file: data/nas1329-rev-13.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1330'
+    series: NAS
+    revision: '13'
+  :file: data/nas1330-rev-13.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1332'
+    series: NAS
+    revision: '10'
+  :file: data/nas1332-rev-10.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1382'
+    series: NAS
+    revision: '5'
+  :file: data/nas1382-rev-5.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1395'
+    series: NAS
+    revision: '11'
+  :file: data/nas1395-rev-11.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1397'
+    series: NAS
+    revision: '8'
+  :file: data/nas1397-rev-8.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1401'
+    series: NAS
+    revision: '4'
+  :file: data/nas1401-rev-4.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1414'
+    series: NAS
+    range_end: NAS1422
+    revision: '7'
+  :file: data/nas1414-nas1422-rev-7.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '14218'
+    series: NASM
+    revision: '3'
+  :file: data/nasm14218-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '14219'
+    series: NASM
+    revision: '2'
+  :file: data/nasm14219-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1423'
+    series: NAS
+    revision: '5'
+  :file: data/nas1423-rev-5.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '14493'
+    series: NASM
+    revision: '1'
+  :file: data/nasm14493-rev-1.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1455'
+    series: NAS
+    revision: '3'
+  :file: data/nas1455-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1464'
+    series: NAS
+    revision: '7'
+  :file: data/nas1464-rev-7.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1494'
+    series: NAS
+    revision: '3'
+  :file: data/nas1494-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1514'
+    series: NAS
+    revision: '3'
+  :file: data/nas1514-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1523'
+    series: NAS
+    revision: '6'
+  :file: data/nas1523-rev-6.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1564'
+    series: NAS
+    revision: '4'
+  :file: data/nas1564-rev-4.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1565'
+    series: NAS
+    revision: '2'
+  :file: data/nas1565-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1581'
+    series: NAS
+    revision: '15'
+  :file: data/nas1581-rev-15.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1587'
+    series: NAS
+    revision: '6'
+  :file: data/nas1587-rev-6.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1587'
+    series: NAS
+    revision: '7'
+  :file: data/nas1587-rev-7.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '15981'
+    series: NASM
+    revision: '3'
+  :file: data/nasm15981-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1611'
+    series: NAS
+    revision: '13'
+  :file: data/nas1611-rev-13.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1612'
+    series: NAS
+    revision: '9'
+  :file: data/nas1612-rev-9.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1613'
+    series: NAS
+    revision: '7'
+  :file: data/nas1613-rev-7.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1620'
+    series: NAS
+    range_end: NAS1628
+    revision: '13'
+  :file: data/nas1620-nas1628-rev-13.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '16208'
+    series: NASM
+    revision: '4'
+  :file: data/nasm16208-rev-4.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1635'
+    series: NAS
+    revision: '6'
+  :file: data/nas1635-rev-6.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '16535'
+    series: NASM
+    revision: '2'
+  :file: data/nasm16535-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1669'
+    series: NAS
+    revision: '9'
+  :file: data/nas1669-rev-9.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1670'
+    series: NAS
+    revision: '9'
+  :file: data/nas1670-rev-9.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1671'
+    series: NAS
+    revision: '12'
+  :file: data/nas1671-rev-12.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1672'
+    series: NAS
+    revision: '10'
+  :file: data/nas1672-rev-10.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1673'
+    series: NAS
+    revision: '10'
+  :file: data/nas1673-rev-10.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1676'
+    series: NAS
+    revision: '4'
+  :file: data/nas1676-rev-4.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1686'
+    series: NAS
+    revision: '5'
+  :file: data/nas1686-rev-5.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1687'
+    series: NAS
+    revision: '5'
+  :file: data/nas1687-rev-5.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '16996'
+    series: NASM
+    revision: '2'
+  :file: data/nasm16996-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '170'
+    series: NAS
+    revision: '6'
+  :file: data/nas170-rev-6.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1716'
+    series: NAS
+    revision: '6'
+  :file: data/nas1716-rev-6.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1720'
+    series: NAS
+    revision: '5'
+  :file: data/nas1720-rev-5.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1721'
+    series: NAS
+    revision: '5'
+  :file: data/nas1721-rev-5.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1722'
+    series: NAS
+    revision: '5'
+  :file: data/nas1722-rev-5.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1724'
+    series: NAS
+    revision: '5'
+  :file: data/nas1724-rev-5.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1729'
+    series: NAS
+    revision: '4'
+  :file: data/nas1729-rev-4.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1734'
+    series: NAS
+    revision: '7'
+  :file: data/nas1734-rev-7.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1740'
+    series: NAS
+    revision: '10'
+  :file: data/nas1740-rev-10.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1750'
+    series: NAS
+    revision: '7'
+  :file: data/nas1750-rev-7.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1751'
+    series: NAS
+    revision: '6'
+  :file: data/nas1751-rev-6.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1752'
+    series: NAS
+    revision: '7'
+  :file: data/nas1752-rev-7.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1753'
+    series: NAS
+    revision: '7'
+  :file: data/nas1753-rev-7.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1763'
+    series: NAS
+    revision: '5'
+  :file: data/nas1763-rev-5.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1764'
+    series: NAS
+    revision: '5'
+  :file: data/nas1764-rev-5.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1770'
+    series: NAS
+    revision: '4'
+  :file: data/nas1770-rev-4.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1771'
+    series: NAS
+    revision: '3'
+  :file: data/nas1771-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1772'
+    series: NAS
+    revision: '3'
+  :file: data/nas1772-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1773'
+    series: NAS
+    revision: '3'
+  :file: data/nas1773-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1774'
+    series: NAS
+    revision: '4'
+  :file: data/nas1774-rev-4.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1775'
+    series: NAS
+    revision: '4'
+  :file: data/nas1775-rev-4.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1776'
+    series: NAS
+    revision: '4'
+  :file: data/nas1776-rev-4.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1777'
+    series: NAS
+    revision: '3'
+  :file: data/nas1777-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1778'
+    series: NAS
+    revision: '3'
+  :file: data/nas1778-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1779'
+    series: NAS
+    revision: '5'
+  :file: data/nas1779-rev-5.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1780'
+    series: NAS
+    revision: '4'
+  :file: data/nas1780-rev-4.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1781'
+    series: NAS
+    revision: '4'
+  :file: data/nas1781-rev-4.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1782'
+    series: NAS
+    revision: '4'
+  :file: data/nas1782-rev-4.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1790'
+    series: NAS
+    revision: '7'
+  :file: data/nas1790-rev-7.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '17984'
+    series: NASM
+    revision: '3'
+  :file: data/nasm17984-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '17985'
+    series: NASM
+    revision: '3'
+  :file: data/nasm17985-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1801'
+    series: NAS
+    revision: '5'
+  :file: data/nas1801-rev-5.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1838'
+    series: NAS
+    revision: '3'
+  :file: data/nas1838-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1919'
+    series: NAS
+    revision: '9'
+  :file: data/nas1919-rev-9.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1921'
+    series: NAS
+    revision: '10'
+  :file: data/nas1921-rev-10.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '1972'
+    series: NAS
+    range_end: NAS1980
+    revision: '8'
+  :file: data/nas1972-nas1980-rev-8.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '20073'
+    series: NASM
+    revision: '3'
+  :file: data/nasm20073-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '20600'
+    series: NASM
+    revision: '3'
+  :file: data/nasm20600-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '20604'
+    series: NASM
+    revision: '4'
+  :file: data/nasm20604-rev-4.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '20700'
+    series: NASM
+    revision: '2'
+  :file: data/nasm20700-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '21042'
+    series: NASM
+    revision: '4'
+  :file: data/nasm21042-rev-4.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '21056'
+    series: NASM
+    revision: '3'
+  :file: data/nasm21056-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '21059'
+    series: NASM
+    revision: '4'
+  :file: data/nasm21059-rev-4.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '21060'
+    series: NASM
+    revision: '4'
+  :file: data/nasm21060-rev-4.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '21061'
+    series: NASM
+    revision: '3'
+  :file: data/nasm21061-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '21062'
+    series: NASM
+    revision: '3'
+  :file: data/nasm21062-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '21063'
+    series: NASM
+    revision: '3'
+  :file: data/nasm21063-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '21070'
+    series: NASM
+    revision: '3'
+  :file: data/nasm21070-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '21071'
+    series: NASM
+    revision: '2'
+  :file: data/nasm21071-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '21074'
+    series: NASM
+    revision: '3'
+  :file: data/nasm21074-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '21075'
+    series: NASM
+    revision: '4'
+  :file: data/nasm21075-rev-4.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '21076'
+    series: NASM
+    revision: '5'
+  :file: data/nasm21076-rev-5.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '21086'
+    series: NASM
+    revision: '2'
+  :file: data/nasm21086-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '21097'
+    series: NASM
+    revision: '2'
+  :file: data/nasm21097-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '21098'
+    series: NASM
+    revision: '3'
+  :file: data/nasm21098-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '21134'
+    series: NASM
+    revision: '3'
+  :file: data/nasm21134-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '21143'
+    series: NASM
+    style: '2'
+    revision: '3'
+  :file: data/nasm21143-2-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '21299'
+    series: NASM
+    revision: '4'
+  :file: data/nasm21299-rev-4.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '21322'
+    series: NASM
+    revision: '3'
+  :file: data/nasm21322-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '24665'
+    series: NASM
+    revision: '3'
+  :file: data/nasm24665-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '24667'
+    series: NASM
+    revision: '3'
+  :file: data/nasm24667-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '27039'
+    series: NASM
+    revision: '6'
+  :file: data/nasm27039-rev-6.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '27980'
+    series: NASM
+    revision: '3'
+  :file: data/nasm27980-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '28042'
+    series: NASM
+    revision: '2'
+  :file: data/nasm28042-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '2842'
+    series: NAS
+    range_end: NAS2850
+    revision: '6'
+  :file: data/nas2842-nas2850-rev-6.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '302'
+    series: NAS
+    range_end: NAS310
+    revision: '7'
+  :file: data/nas302-nas310-rev-7.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '312'
+    series: NAS
+    range_end: NAS320
+    revision: '7'
+  :file: data/nas312-nas320-rev-7.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '315'
+    series: NASM
+    revision: '4'
+  :file: data/nasm315-rev-4.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '316'
+    series: NASM
+    revision: '3'
+  :file: data/nasm316-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '320'
+    series: NASM
+    revision: '4'
+  :file: data/nasm320-rev-4.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '322'
+    series: NAS
+    range_end: NAS330
+    revision: '8'
+  :file: data/nas322-nas330-rev-8.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '33540'
+    series: NASM
+    revision: '4'
+  :file: data/nasm33540-rev-4.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '35275'
+    series: NASM
+    revision: '3'
+  :file: data/nasm35275-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '35276'
+    series: NASM
+    revision: '3'
+  :file: data/nasm35276-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '35649'
+    series: NASM
+    revision: '2'
+  :file: data/nasm35649-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '35650'
+    series: NASM
+    revision: '4'
+  :file: data/nasm35650-rev-4.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '35674'
+    series: NASM
+    revision: '3'
+  :file: data/nasm35674-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '35756'
+    series: NASM
+    revision: '3'
+  :file: data/nasm35756-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '380'
+    series: NAS
+    revision: '19'
+  :file: data/nas380-rev-19.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '386'
+    series: NASM
+    revision: '2'
+  :file: data/nasm386-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '3926'
+    series: NASM
+    revision: '2'
+  :file: data/nasm3926-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '4003'
+    series: NAS
+    revision: '14'
+  :file: data/nas4003-rev-14.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '4004'
+    series: NAS
+    revision: '17'
+  :file: data/nas4004-rev-17.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '4006'
+    series: NAS
+    revision: '8'
+  :file: data/nas4006-rev-8.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '410'
+    series: NAS
+    revision: '6'
+  :file: data/nas410-rev-6.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '411'
+    series: NAS
+    revision: '4'
+  :file: data/nas411-rev-4.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '4118'
+    series: NAS
+    revision: '2'
+  :file: data/nas4118-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '45938'
+    series: NASM
+    style: '3'
+    revision: '2'
+  :file: data/nasm45938-3-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '47195'
+    series: NASM
+    revision: '3'
+  :file: data/nasm47195-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '47196'
+    series: NASM
+    revision: '4'
+  :file: data/nasm47196-rev-4.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '488'
+    series: NAS
+    revision: '6'
+  :file: data/nas488-rev-6.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '509'
+    series: NAS
+    revision: '9'
+  :file: data/nas509-rev-9.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '51045'
+    series: NASM
+    revision: '3'
+  :file: data/nasm51045-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '51047'
+    series: NASM
+    revision: '3'
+  :file: data/nasm51047-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '513'
+    series: NAS
+    revision: '10'
+  :file: data/nas513-rev-10.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '514'
+    series: NAS
+    revision: '10'
+  :file: data/nas514-rev-10.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '5170'
+    series: NAS
+    revision: '2'
+  :file: data/nas5170-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '51833'
+    series: NASM
+    revision: '3'
+  :file: data/nasm51833-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '51862'
+    series: NASM
+    revision: '3'
+  :file: data/nasm51862-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '525'
+    series: NASM
+    revision: '4'
+  :file: data/nasm525-rev-4.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '5311'
+    series: NAS
+    revision: '3'
+  :file: data/nas5311-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '5312'
+    series: NAS
+    revision: '3'
+  :file: data/nas5312-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '5313'
+    series: NAS
+    revision: '2'
+  :file: data/nas5313-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '5316'
+    series: NAS
+    revision: '3'
+  :file: data/nas5316-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '5319'
+    series: NAS
+    revision: '4'
+  :file: data/nas5319-rev-4.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '537'
+    series: NAS
+    revision: '11'
+  :file: data/nas537-rev-11.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '538'
+    series: NAS
+    revision: '12'
+  :file: data/nas538-rev-12.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '592'
+    series: NAS
+    revision: '8'
+  :file: data/nas592-rev-8.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '6303'
+    series: NAS
+    range_end: NAS6320
+    revision: '11'
+  :file: data/nas6303-nas6320-rev-11.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '63540'
+    series: NASM
+    style: '4'
+    revision: '2'
+  :file: data/nasm63540-4-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '63540'
+    series: NASM
+    style: '6'
+    revision: '2'
+  :file: data/nasm63540-6-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '662'
+    series: NAS
+    revision: '14'
+  :file: data/nas662-rev-14.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '662'
+    series: NAS
+    revision: '15'
+  :file: data/nas662-rev-15.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '6703'
+    series: NAS
+    range_end: NAS6720
+    revision: '13'
+  :file: data/nas6703-nas6720-rev-13.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '673'
+    series: NAS
+    range_end: NAS678
+    revision: '8'
+  :file: data/nas673-nas678-rev-8.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '679'
+    series: NAS
+    revision: '12'
+  :file: data/nas679-rev-12.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '6803'
+    series: NAS
+    range_end: NAS6820
+    revision: '11'
+  :file: data/nas6803-nas6820-rev-11.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '6913'
+    series: NAS
+    revision: '3'
+  :file: data/nas6913-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '7203'
+    series: NAS
+    range_end: NAS7216
+    revision: '8'
+  :file: data/nas7203-nas7216-rev-8.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '73'
+    series: NAS
+    revision: '11'
+  :file: data/nas73-rev-11.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '74'
+    series: NAS
+    revision: '8'
+  :file: data/nas74-rev-8.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '76'
+    series: NAS
+    revision: '12'
+  :file: data/nas76-rev-12.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '77'
+    series: NAS
+    revision: '16'
+  :file: data/nas77-rev-16.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '7839'
+    series: NASM
+    revision: '2'
+  :file: data/nasm7839-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '8100'
+    series: NAS
+    range_end: NAS8106
+    revision: '7'
+  :file: data/nas8100-nas8106-rev-7.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '81177'
+    series: NASM
+    style: '3'
+    revision: '2'
+  :file: data/nasm81177-3-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '821'
+    series: NAS
+    revision: '1'
+  :file: data/nas821-rev-1.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '835'
+    series: NAS
+    revision: '2'
+  :file: data/nas835-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '8702'
+    series: NAS
+    range_end: NAS8716
+    revision: '2'
+  :file: data/nas8702-nas8716-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '9006'
+    series: NASM
+    revision: '3'
+  :file: data/nasm9006-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '90726'
+    series: NASM
+    revision: '3'
+  :file: data/nasm90726-rev-3.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '91524'
+    series: NASM
+    revision: '2'
+  :file: data/nasm91524-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '9300'
+    series: NAS
+    dash_number: '002'
+    revision: '1'
+  :file: data/nas9300-002-rev-1.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '9300'
+    series: NAS
+    dash_number: '110'
+    revision: '2'
+  :file: data/nas9300-110-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '9301'
+    series: NAS
+    revision: '8'
+  :file: data/nas9301-rev-8.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '9302'
+    series: NAS
+    revision: '8'
+  :file: data/nas9302-rev-8.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '9303'
+    series: NAS
+    revision: '8'
+  :file: data/nas9303-rev-8.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '9304'
+    series: NAS
+    revision: '8'
+  :file: data/nas9304-rev-8.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '9305'
+    series: NAS
+    revision: '8'
+  :file: data/nas9305-rev-8.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '9307'
+    series: NAS
+    revision: '6'
+  :file: data/nas9307-rev-6.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '9308'
+    series: NAS
+    revision: '6'
+  :file: data/nas9308-rev-6.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '9309'
+    series: NAS
+    revision: '6'
+  :file: data/nas9309-rev-6.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '9310'
+    series: NAS
+    revision: '5'
+  :file: data/nas9310-rev-5.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '9311'
+    series: NAS
+    revision: '6'
+  :file: data/nas9311-rev-6.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '9924'
+    series: NAS
+    revision: '2'
+  :file: data/nas9924-rev-2.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '9927'
+    series: NAS
+    revision: '1'
+  :file: data/nas9927-rev-1.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '9930'
+    series: NAS
+    revision: '1'
+  :file: data/nas9930-rev-1.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '9932'
+    series: NAS
+    dash_number: '1'
+    revision: '1'
+  :file: data/nas9932-1-rev-1.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '9932'
+    series: NAS
+    dash_number: '2'
+    revision: '1'
+  :file: data/nas9932-2-rev-1.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '9932'
+    series: NAS
+    dash_number: '3'
+    revision: '1'
+  :file: data/nas9932-3-rev-1.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '9932'
+    series: NAS
+    dash_number: '4'
+    revision: '1'
+  :file: data/nas9932-4-rev-1.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '9932'
+    series: NAS
+    dash_number: '5'
+    revision: '1'
+  :file: data/nas9932-5-rev-1.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '9932'
+    series: NAS
+    revision: '1'
+  :file: data/nas9932-rev-1.yaml
+- :id:
+    _type: pubid:aia:part-standard
+    number: '9934'
+    series: NAS
+    revision: '1'
+  :file: data/nas9934-rev-1.yaml

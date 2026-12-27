@@ -1,0 +1,49 @@
+---
+id: NAS1190Rev19
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: FULL THREAD, CRUCIFORM AND
+  type: title-main
+- language: en
+  script: Latn
+  content: FULL THREAD, CRUCIFORM AND
+  type: main
+source:
+- type: src
+  content: https://www.aia-aerospace.org/wp-content/uploads/26-02-NAS-Mailing-28-February-202690.pdf
+docidentifier:
+- content: NAS1190 Rev 19
+  type: AIA
+  primary: true
+- content: P2569AIA
+  type: AIA-PROJECT
+date:
+- type: circulated
+  at: '2026-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Aerospace Industries Association of America, Inc.
+    abbreviation:
+      content: AIA
+    identifier:
+    - type: uri
+      content: https://www.aia-aerospace.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: aia

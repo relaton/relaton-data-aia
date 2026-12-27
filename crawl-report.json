@@ -1,0 +1,105 @@
+{
+  "counts": {
+    "records_seen": 250,
+    "records_enumerated": 250,
+    "records_skipped": 0,
+    "records_fetched": 250,
+    "records_unchanged": 0,
+    "records_written": 250,
+    "records_failed": 0,
+    "records_unindexed": 8,
+    "records_pruned": 0,
+    "prune_refused": 0,
+    "collisions": 0,
+    "sources_fetched": 0,
+    "files_written": 0
+  },
+  "timings": {},
+  "upstream_errors": {},
+  "lists": {
+    "failed": [],
+    "unindexed": [
+      {
+        "file": "data/nas9300-003-rev-new.yaml",
+        "id": "NAS9300-003 Rev NEW",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 17."
+      },
+      {
+        "file": "data/nas9300-010-rev-new.yaml",
+        "id": "NAS9300-010 Rev NEW",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 17."
+      },
+      {
+        "file": "data/nas9300-205-rev-new.yaml",
+        "id": "NAS9300-205 Rev NEW",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 17."
+      },
+      {
+        "file": "data/nas9300-500-rev-new.yaml",
+        "id": "NAS9300-500 Rev NEW",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 17."
+      },
+      {
+        "file": "data/nas9400-1-rev-new.yaml",
+        "id": "NAS9400-1 Rev NEW",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 15."
+      },
+      {
+        "file": "data/nas9400-2-rev-new.yaml",
+        "id": "NAS9400-2 Rev NEW",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 15."
+      },
+      {
+        "file": "data/nas9400-3-rev-new.yaml",
+        "id": "NAS9400-3 Rev NEW",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 15."
+      },
+      {
+        "file": "data/nas999-rev-cancellation.yaml",
+        "id": "NAS999 Rev CANCELLATION",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 12."
+      }
+    ],
+    "pruned": [],
+    "collisions": []
+  },
+  "lists_truncated": [],
+  "started_at": "2026-12-27T11:08:22+08:00",
+  "finished_at": "2026-12-27T11:08:40+08:00",
+  "duration_seconds": 17.508,
+  "version": 1,
+  "dataset": "aia",
+  "repository": "relaton/relaton-data-aia",
+  "run_id": "20261227T030822Z-68429",
+  "source_revision": "",
+  "options": {
+    "output": "/tmp/wave2/relaton-data-aia",
+    "limit": null,
+    "resume": false,
+    "skip_existing": false,
+    "force": false,
+    "prune": true,
+    "workers": 4,
+    "delay": 1.0,
+    "rows_file": null,
+    "since": null,
+    "index_name": null,
+    "no_index": false,
+    "dry_run": false,
+    "extra": {},
+    "positionals": []
+  },
+  "http": {
+    "requests": 15,
+    "retries": 0,
+    "throttled": 0
+  },
+  "pacing": {
+    "gap": 1.0,
+    "requests": 15,
+    "slept": 11.747,
+    "throttle_rounds": 0,
+    "throttled": 0,
+    "gave_up": false
+  }
+}

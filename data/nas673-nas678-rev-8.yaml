@@ -1,0 +1,51 @@
+---
+id: NAS673NAS678Rev8
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BOLT, TENSION, HEXAGON HEAD, CLOSE TOLERANCE, 6AI-4V TITANIUM ALLOY, 160
+    KSI Ftu
+  type: title-main
+- language: en
+  script: Latn
+  content: BOLT, TENSION, HEXAGON HEAD, CLOSE TOLERANCE, 6AI-4V TITANIUM ALLOY, 160
+    KSI Ftu
+  type: main
+source:
+- type: src
+  content: https://www.aia-aerospace.org/wp-content/uploads/26-04-NAS-Mailing-30-April-2026.pdf
+docidentifier:
+- content: NAS673-NAS678 Rev 8
+  type: AIA
+  primary: true
+- content: P755AIA-20105
+  type: AIA-PROJECT
+date:
+- type: circulated
+  at: '2026-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Aerospace Industries Association of America, Inc.
+    abbreviation:
+      content: AIA
+    identifier:
+    - type: uri
+      content: https://www.aia-aerospace.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: inactive-for-new-design
+ext:
+  doctype:
+    content: standard
+  flavor: aia

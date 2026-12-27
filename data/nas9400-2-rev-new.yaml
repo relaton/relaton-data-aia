@@ -1,0 +1,49 @@
+---
+id: NAS94002RevNEW
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'TRADE COMPLIANCE STANDARD PART 2: JURISDICTIONAL ANALYSIS AND'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'TRADE COMPLIANCE STANDARD PART 2: JURISDICTIONAL ANALYSIS AND'
+  type: main
+source:
+- type: src
+  content: https://www.aia-aerospace.org/wp-content/uploads/26-09-NAS-Mailing-30-September-2026.pdf
+docidentifier:
+- content: NAS9400-2 Rev NEW
+  type: AIA
+  primary: true
+- content: ECC017
+  type: AIA-PROJECT
+date:
+- type: circulated
+  at: '2026-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Aerospace Industries Association of America, Inc.
+    abbreviation:
+      content: AIA
+    identifier:
+    - type: uri
+      content: https://www.aia-aerospace.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: stabilized
+ext:
+  doctype:
+    content: standard
+  flavor: aia

@@ -1,0 +1,49 @@
+---
+id: NASM91524Rev2
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: KNOB, CONTROL, SHORT BAR, METAL AND PLASTIC
+  type: title-main
+- language: en
+  script: Latn
+  content: KNOB, CONTROL, SHORT BAR, METAL AND PLASTIC
+  type: main
+source:
+- type: src
+  content: https://www.aia-aerospace.org/wp-content/uploads/26-04-NAS-Mailing-30-April-2026.pdf
+docidentifier:
+- content: NASM91524 Rev 2
+  type: AIA
+  primary: true
+- content: P755AIA-17143
+  type: AIA-PROJECT
+date:
+- type: circulated
+  at: '2026-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Aerospace Industries Association of America, Inc.
+    abbreviation:
+      content: AIA
+    identifier:
+    - type: uri
+      content: https://www.aia-aerospace.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: aia

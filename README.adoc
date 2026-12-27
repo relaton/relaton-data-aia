@@ -1,0 +1,44 @@
+= relaton-data-aia
+
+Bibliographic data of the Aerospace Industries Association of America (AIA) National Aerospace Standards publications in Relaton YAML format, for the
+`Relaton::Aia` flavor of the
+https://github.com/relaton/relaton[relaton] gem.
+
+== Source
+
+AIA publishes its catalogue as NAS/NASM mailings: one PDF memorandum a month at https://www.aia-aerospace.org/standards/[aia-aerospace.org], addressed to the National Aerospace Standards Committee, listing the standards the mailing carries — designation, revision, status code, project/custodian and title. Fourteen public mailings at the 2026-12-27 count, holding 198 standards between them.
+
+Only factual bibliographic metadata is copied: the designation, title,
+publication dates, edition, status and the publisher as the source states them.
+
+== Contents
+
+`data/*.yaml`:: one Relaton YAML document per the Aerospace Industries Association of America (AIA) National Aerospace Standards document
+`index-v2.yaml`, `index-v2.zip`:: the pubid (`Pubid::Aia`)
+  index
+
+The machine index (manifest and shards) is published on GitHub Pages at
+https://relaton.github.io/relaton-data-aia/ and read by
+`Relaton::Aia::Bibliography`.
+
+== Crawl
+
+[source,sh]
+----
+bundle install
+bundle exec relaton-fetch aia        # crawl into ./
+bundle exec relaton-fetch check aia  # round-trip check of data/*.yaml
+bundle exec ruby check_data.rb              # the shared check-data workflow
+----
+
+The daily `Crawler` workflow runs `relaton-fetch aia`, records
+`provenance.json` and `crawl-report.json`, and commits the result. `Deploy`
+then publishes the Pages index, and `api.relaton.org ingest` tells the API
+to re-ingest the flavor.
+
+== Workflows
+
+The files in `.github/workflows/` are managed by
+https://github.com/relaton/support[relaton/support] (Cimas), except
+`api-relaton-dispatch.yml`, which this repo owns. Do not edit the synced
+ones here: change the templates in `support/cimas-config/gh-actions/`.

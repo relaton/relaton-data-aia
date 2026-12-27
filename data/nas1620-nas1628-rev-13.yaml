@@ -1,0 +1,49 @@
+---
+id: NAS1620NAS1628Rev13
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: SCREW, MACHINE, FLAT 100° HEAD, SHORT THREAD, OFFSET CRUCIFORM RECESS
+  type: title-main
+- language: en
+  script: Latn
+  content: SCREW, MACHINE, FLAT 100° HEAD, SHORT THREAD, OFFSET CRUCIFORM RECESS
+  type: main
+source:
+- type: src
+  content: https://www.aia-aerospace.org/wp-content/uploads/26-04-NAS-Mailing-30-April-2026.pdf
+docidentifier:
+- content: NAS1620-NAS1628 Rev 13
+  type: AIA
+  primary: true
+- content: P2132AIA
+  type: AIA-PROJECT
+date:
+- type: circulated
+  at: '2026-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Aerospace Industries Association of America, Inc.
+    abbreviation:
+      content: AIA
+    identifier:
+    - type: uri
+      content: https://www.aia-aerospace.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: aia

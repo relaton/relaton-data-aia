@@ -1,0 +1,51 @@
+---
+id: NAS1751Rev6
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: FASTENER, BLIND, INTERNALLY THREADED, EXTERNAL SLEEVE, GENERAL PURPOSE,
+    PROTRUDING HEAD, SELF-LOCKING, .016 (1/64”) OVERSIZE
+  type: title-main
+- language: en
+  script: Latn
+  content: FASTENER, BLIND, INTERNALLY THREADED, EXTERNAL SLEEVE, GENERAL PURPOSE,
+    PROTRUDING HEAD, SELF-LOCKING, .016 (1/64”) OVERSIZE
+  type: main
+source:
+- type: src
+  content: https://www.aia-aerospace.org/wp-content/uploads/26-07-NAS-Mailing-31-July-2026.pdf
+docidentifier:
+- content: NAS1751 Rev 6
+  type: AIA
+  primary: true
+- content: P755AIA-18402
+  type: AIA-PROJECT
+date:
+- type: circulated
+  at: '2026-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Aerospace Industries Association of America, Inc.
+    abbreviation:
+      content: AIA
+    identifier:
+    - type: uri
+      content: https://www.aia-aerospace.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: aia

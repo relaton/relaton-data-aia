@@ -1,0 +1,49 @@
+---
+id: NAS76Rev12
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BUSHING, PLAIN, PRESS FIT, COPPER & BRONZE
+  type: title-main
+- language: en
+  script: Latn
+  content: BUSHING, PLAIN, PRESS FIT, COPPER & BRONZE
+  type: main
+source:
+- type: src
+  content: https://www.aia-aerospace.org/wp-content/uploads/26-01-NAS-Mailing-30-January-202620.pdf
+docidentifier:
+- content: NAS76 Rev 12
+  type: AIA
+  primary: true
+- content: P2419AIA
+  type: AIA-PROJECT
+date:
+- type: circulated
+  at: '2026-01-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Aerospace Industries Association of America, Inc.
+    abbreviation:
+      content: AIA
+    identifier:
+    - type: uri
+      content: https://www.aia-aerospace.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: aia
